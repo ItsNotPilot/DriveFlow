@@ -1,0 +1,12 @@
+build/
+debug/
+release/
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.env
+.env.*
+!.env.example
+*.pdf
+*.png
+CMakeLists.txt.user*

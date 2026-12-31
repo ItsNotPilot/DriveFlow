@@ -1,0 +1,10 @@
+build/
+debug/
+release/
+CMakeLists.txt.user*
+*.pro.user
+*.pro.user.*
+.qtcreator/
+.env
+.env.*
+!.env.example
