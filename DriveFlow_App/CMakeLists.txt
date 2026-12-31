@@ -60,5 +60,11 @@ add_executable(DriveFlow WIN32
 target_include_directories(DriveFlow PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/modules/shared)
 target_link_libraries(DriveFlow PRIVATE Qt6::Widgets Qt6::Sql Qt6::PrintSupport Qt6::Network) # Network: password hashing only
 
+# Icon of the program file and its shortcuts in Windows. The windows use the PNG in resources.qrc.
+if(WIN32)
+    enable_language(RC)
+    target_sources(DriveFlow PRIVATE resources/driveflow.rc)
+endif()
+
 # The app looks for .env in the folders above the program, so the program stays inside this project.
 set_target_properties(DriveFlow PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/build/bin")

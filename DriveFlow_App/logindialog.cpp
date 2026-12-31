@@ -6,6 +6,7 @@
 #include <QCheckBox>
 #include <QGuiApplication>
 #include <QHBoxLayout>
+#include <QIcon>
 #include <QLabel>
 #include <QLineEdit>
 #include <QMessageBox>
@@ -20,9 +21,9 @@ LoginDialog::LoginDialog(QWidget *parent) : QDialog(parent)
     layout->setContentsMargins(36, 32, 36, 26);
     layout->setSpacing(12);
     auto *brandRow = new QHBoxLayout;
-    auto *mark = new QLabel(QStringLiteral("DF"), this);
-    mark->setObjectName(QStringLiteral("brandMark"));
-    mark->setAlignment(Qt::AlignCenter);
+    auto *mark = new QLabel(this);
+    mark->setFixedSize(46, 46);
+    mark->setPixmap(QIcon(QStringLiteral(":/icons/driveflow.png")).pixmap(QSize(46, 46), devicePixelRatioF()));
     auto *names = new QVBoxLayout;
     auto *brand = new QLabel(QStringLiteral("DriveFlow"), this);
     brand->setObjectName(QStringLiteral("sidebarBrand"));

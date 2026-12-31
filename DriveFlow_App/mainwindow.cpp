@@ -13,6 +13,7 @@
 #include <QComboBox>
 #include <QFrame>
 #include <QHBoxLayout>
+#include <QIcon>
 #include <QLabel>
 #include <QLineEdit>
 #include <QMessageBox>
@@ -133,9 +134,9 @@ QWidget *MainWindow::createSidebar()
     layout->setContentsMargins(16, 25, 16, 18);
     layout->setSpacing(8);
     auto *brandRow = new QHBoxLayout;
-    auto *mark = new QLabel(QStringLiteral("DF"), sidebar);
-    mark->setObjectName(QStringLiteral("brandMark"));
-    mark->setAlignment(Qt::AlignCenter);
+    auto *mark = new QLabel(sidebar);
+    mark->setFixedSize(46, 46);
+    mark->setPixmap(QIcon(QStringLiteral(":/icons/driveflow.png")).pixmap(QSize(46, 46), devicePixelRatioF()));
     auto *names = new QVBoxLayout;
     auto *brand = new QLabel(QStringLiteral("DriveFlow"), sidebar);
     brand->setObjectName(QStringLiteral("sidebarBrand"));

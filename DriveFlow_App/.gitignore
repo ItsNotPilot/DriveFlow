@@ -9,4 +9,5 @@ release/
 !.env.example
 *.pdf
 *.png
+!resources/icons/*.png
 CMakeLists.txt.user*

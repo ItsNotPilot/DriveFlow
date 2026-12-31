@@ -5,6 +5,7 @@
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QIcon>
 #include <QIODevice>
 #include <QStringList>
 
@@ -42,6 +43,7 @@ int main(int argc, char *argv[])
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("DriveFlow"));
     app.setOrganizationName(QStringLiteral("DriveFlow"));
+    app.setWindowIcon(QIcon(QStringLiteral(":/icons/driveflow.png")));
     loadLocalEnvironment();
 
     QFile styleFile(QStringLiteral(":/styles/style.qss"));

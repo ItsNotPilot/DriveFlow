@@ -1,10 +1,22 @@
-# DriveFlow rebuild
+<img src="DriveFlow_App/resources/icons/driveflow.png" width="96" alt="DriveFlow icon">
 
-This clean workspace mirrors the supplied student-project layout. Each module lives in an outer owner folder and an inner project folder of the same name. Student projects are standalone; the Oracle schema and the design contract are shared.
+# DriveFlow
+
+Car rental management in C++17, Qt 6, and Oracle 11g: vehicles, customers, reservations and contracts, maintenance and incidents, with a dashboard, sign-in, and roles.
+
+Each module lives in an outer owner folder and an inner project folder of the same name. Student projects are standalone; the Oracle schema and the design contract are shared.
 
 ## The complete application
 
 Open `DriveFlow_App/CMakeLists.txt` in Qt Creator to run all four modules in one window, with a dashboard. It has a sign-in window, and an administrator gives each user a role with permissions. The user tables come from `sql/04_driveflow_users.sql`. The folder holds the whole project, including the four modules and the SQL scripts, so it can be moved or shared alone. Its modules are copies: a later change in a student folder must also be made in `DriveFlow_App/modules`.
+
+### Run it
+
+1. In an empty Oracle account, run `DriveFlow_App/sql/driveflow_full_database.sql`.
+2. Copy `DriveFlow_App/.env.example` to `DriveFlow_App/.env` and enter your Oracle username and password. Git ignores this file.
+3. Open `DriveFlow_App/CMakeLists.txt` in Qt Creator with a Qt 6.8 or later kit, then run `DriveFlow`. The first start asks for an administrator account.
+
+The connection uses Oracle's ODBC driver by default.
 
 ## Modules, also available as separate programs
 

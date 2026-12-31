@@ -1,5 +1,6 @@
 <RCC>
   <qresource prefix="/">
+    <file alias="icons/driveflow.png">icons/driveflow.png</file>
     <file alias="styles/style.qss">styles/style.qss</file>
   </qresource>
 </RCC>
